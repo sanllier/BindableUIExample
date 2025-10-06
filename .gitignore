@@ -1,0 +1,68 @@
+# Tuist: исключение автоматически сгенерированных файлов
+# Папка сгенерированных данных Tuist
+/.tuist-generated
+Onside.xcworkspace/.tuist-generated
+build/
+
+# Исключение Derived данных (временные файлы и кэш)
+Derived/
+Derived/Sources/
+
+# Исключение сгенерированных файлов модулей
+Modules/**/*.xcodeproj
+Modules/**/*.xcodeproj/project.pbxproj
+Contrib/**/*.xcodeproj
+Contrib/**/*.xcodeproj/project.pbxproj
+Macroses/**/*.xcodeproj
+Macroses/**/*.xcodeproj/project.pbxproj
+**/Generated/*
+
+# Исключение сгенерированных файлов CLI
+.vscode/launch.json
+Tools/AnalyticsGenerator/.swiftpm/xcode/package.xcworkspace
+Tools/AnalyticsGenerator/Package.resolved
+
+# Исключение для файлов Xcode проекта
+Onside.xcodeproj/
+Onside.xcodeproj/xcshareddata/
+Onside.xcodeproj/xcshareddata/xcschemes/
+Onside.xcodeproj/xcshareddata/xcschemes/*.xcscheme
+Onside.xcodeproj/project.pbxproj
+
+# Исключение для временных данных Xcode Workspace
+Onside.xcworkspace/
+Onside.xcworkspace/contents.xcworkspacedata
+Onside.xcworkspace/xcshareddata/
+Onside.xcworkspace/xcuserdata/
+
+# Общие файлы Xcode, которые генерируются автоматически и не должны попадать в репозиторий
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Исключение для временных Swift файлов
+*.generated.swift
+
+# Swift Package Manager: исключение временных файлов сборки
+.build/
+spm_packages/
+
+# CocoaPods: исключение локальной папки Pods
+Pods/
+
+# Fastlane: исключение временных файлов отчетов и скриншотов
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Исключение локальных данных пользователей и настроек IDE
+xcuserdata/
+
+# Другие временные файлы и кэш
+*.DS_Store
+*.icloud
+
+# Если нужно оставить `project.pbxproj` в репозитории, раскомментируйте:
+# !Onside.xcodeproj/project.pbxproj
+# !Modules/*/*.xcodeproj/project.pbxproj
