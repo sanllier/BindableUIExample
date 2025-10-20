@@ -22,6 +22,7 @@ final class RootScreenDriver: SUIRoot<RootScreenView>.Driver {
         switch action {
         case .showSUIExample: router?.showSUIExample()
         case .showUIKitExample: router?.showUIKitExample()
+        case .showCharacterList: router?.showCharacterList()
         }
     }
 

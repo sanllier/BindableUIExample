@@ -14,6 +14,7 @@ struct RootScreenView: SUIRootContent {
     enum Action {
         case showSUIExample
         case showUIKitExample
+        case showCharacterList
     }
 
     private let viewStore: ViewStore
@@ -23,9 +24,13 @@ struct RootScreenView: SUIRootContent {
     }
 
     var body: some View {
-        HStack(spacing: 20.0) {
-            FancyButton(title: "SUI Example", viewStore: viewStore, action: .showSUIExample)
-            FancyButton(title: "UIKit Example", viewStore: viewStore, action: .showUIKitExample)
+        VStack(spacing: 30.0) {
+            HStack(spacing: 20.0) {
+                FancyButton(title: "SUI Example", viewStore: viewStore, action: .showSUIExample)
+                FancyButton(title: "UIKit Example", viewStore: viewStore, action: .showUIKitExample)
+            }
+            
+            FancyButton(title: "Rick and Morty", viewStore: viewStore, action: .showCharacterList)
         }
     }
 
